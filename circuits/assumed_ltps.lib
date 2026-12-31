@@ -17,16 +17,17 @@
 * switch: d g s, with a constant overlap capacitance on each side
 .subckt psw d g s
 B1 s d I = {kp/2*wsw/lsw}*(q(v(s,g)-{vt})^2-q(v(d,g)-{vt})^2)*(1+{lam}*abs(v(s,d)))
-B2 s d I = v(s,d)/{roff*lsw/wsw}/(1+abs(v(s,d))/{vsat}) + {wsw/3}*leak(v(s,d),v(g)-max(v(s),v(d)))
+B2 s d I = v(s,d)/({roff*lsw/wsw})/(1+abs(v(s,d))/{vsat}) + {wsw/3}*leak(v(s,d),v(g)-max(v(s),v(d)))
 C1 g s {cov}
 C2 g d {cov}
 .ends
 
-* drive TFT: d g s. dvt is the threshold error to be compensated.
+* drive TFT: d g s. dvt is the threshold error to be compensated. The threshold voltage is -vt+dvt, and dvt > 0 reduces its
+* magnitude. ngspice drops the braces, and the expressions in them therefore need parentheses.
 * ctd is the channel capacitance, lumped at the source (constant).
 .subckt ptd d g s dvt=0
-B1 s d I = {kp/2*wtd/ltd}*(q(v(s,g)-{vt+dvt})^2-q(v(d,g)-{vt+dvt})^2)*(1+{lam}*abs(v(s,d)))
-B2 s d I = v(s,d)/{roff*ltd/wtd}/(1+abs(v(s,d))/{vsat})
+B1 s d I = {kp/2*wtd/ltd}*(q(v(s,g)-({vt-dvt}))^2-q(v(d,g)-({vt-dvt}))^2)*(1+{lam}*abs(v(s,d)))
+B2 s d I = v(s,d)/({roff*ltd/wtd})/(1+abs(v(s,d))/{vsat})
 C1 g s {cov+ctd}
 C2 g d {cov}
 .ends
