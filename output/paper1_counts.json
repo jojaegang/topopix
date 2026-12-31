@@ -1,0 +1,278 @@
+{
+ "basic": {
+  "counts": {
+   "simple": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0
+    }
+   },
+   "free": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 6,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 14
+    }
+   }
+  },
+  "funnel": {
+   "sets": 13678139120,
+   "init": 23625,
+   "write": 133,
+   "emit": 24,
+   "init_voltage": 11901,
+   "write_voltage": 15,
+   "joined": 7215,
+   "joined_voltage": 260
+  }
+ },
+ "two initialization voltages": {
+  "counts": {
+   "simple": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 3
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0
+    }
+   },
+   "free": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 12
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 4
+    }
+   }
+  },
+  "funnel": {
+   "sets": 53107265988,
+   "init": 53944,
+   "write": 266,
+   "emit": 32,
+   "init_voltage": 15934,
+   "write_voltage": 30,
+   "joined": 16468,
+   "joined_voltage": 492
+  }
+ },
+ "initialization current allowed": {
+  "counts": {
+   "simple": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0
+    }
+   },
+   "free": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 6,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 6,
+     "7": 0
+    }
+   }
+  },
+  "funnel": {
+   "sets": 13678139120,
+   "init": 32669,
+   "write": 133,
+   "emit": 24,
+   "init_voltage": 15855,
+   "write_voltage": 15,
+   "joined": 11781,
+   "joined_voltage": 587
+  }
+ },
+ "simultaneous emission": {
+  "counts": {
+   "simple": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 3,
+     "6": 0,
+     "7": 0
+    }
+   },
+   "free": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 6,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 6,
+     "6": 3,
+     "7": 10
+    }
+   }
+  },
+  "funnel": {
+   "sets": 14715497562,
+   "init": 25021,
+   "write": 137,
+   "emit": 32,
+   "init_voltage": 12717,
+   "write_voltage": 19,
+   "joined": 7715,
+   "joined_voltage": 760
+  }
+ },
+ "simultaneous emission, initialization current allowed": {
+  "counts": {
+   "simple": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 3,
+     "6": 0,
+     "7": 0
+    }
+   },
+   "free": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 6,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 3,
+     "5": 0,
+     "6": 6,
+     "7": 0
+    }
+   }
+  },
+  "funnel": {
+   "sets": 14715497562,
+   "init": 34577,
+   "write": 137,
+   "emit": 32,
+   "init_voltage": 16912,
+   "write_voltage": 19,
+   "joined": 12701,
+   "joined_voltage": 1507
+  }
+ },
+ "internal node": {
+  "counts": {
+   "simple": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0
+    }
+   },
+   "free": {
+    "source": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 6,
+     "7": 6
+    },
+    "capacitor": {
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 20
+    }
+   }
+  },
+  "funnel": {
+   "sets": 102759827282,
+   "init": 671,
+   "write": 472,
+   "emit": 61,
+   "init_voltage": 5779,
+   "write_voltage": 59,
+   "joined": 1557,
+   "joined_voltage": 226
+  }
+ }
+}

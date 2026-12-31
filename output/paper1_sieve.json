@@ -1,0 +1,178 @@
+{
+ "all": 228043238,
+ "init": {
+  "rejected": {
+   "short": 36714331,
+   "oled": 42471920,
+   "gate": 133573069,
+   "plate": 8351217
+  },
+  "left": 6932701
+ },
+ "write": {
+  "rejected": {
+   "short": 537968,
+   "diode": 5692347,
+   "td": 229277,
+   "oled": 202181,
+   "data": 257761,
+   "current": 5467
+  },
+  "left": 7700
+ },
+ "emit": {
+  "rejected": {
+   "short": 491,
+   "path": 7027,
+   "td": 80,
+   "gate": 25,
+   "data": 0,
+   "plate": 49
+  },
+  "left": 28
+ },
+ "reset": {
+  "rejected": {
+   "anode": 20
+  },
+  "left": 8
+ },
+ "circuits": [
+  {
+   "wires": [
+    "P=VDD"
+   ],
+   "init": [
+    "R-N"
+   ],
+   "write": [
+    "D-S",
+    "R-A",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  },
+  {
+   "wires": [
+    "P=VDD"
+   ],
+   "init": [
+    "R-N",
+    "A-N"
+   ],
+   "write": [
+    "D-S",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  },
+  {
+   "wires": [
+    "P=VDD"
+   ],
+   "init": [
+    "R-A",
+    "A-N"
+   ],
+   "write": [
+    "D-S",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  },
+  {
+   "wires": [
+    "P=VDD"
+   ],
+   "init": [
+    "R-A",
+    "R-N"
+   ],
+   "write": [
+    "D-S",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  },
+  {
+   "wires": [
+    "P=R"
+   ],
+   "init": [
+    "R-N"
+   ],
+   "write": [
+    "D-S",
+    "R-A",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  },
+  {
+   "wires": [
+    "P=R"
+   ],
+   "init": [
+    "R-N",
+    "A-N"
+   ],
+   "write": [
+    "D-S",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  },
+  {
+   "wires": [
+    "P=R"
+   ],
+   "init": [
+    "R-A",
+    "A-N"
+   ],
+   "write": [
+    "D-S",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  },
+  {
+   "wires": [
+    "P=R"
+   ],
+   "init": [
+    "R-A",
+    "R-N"
+   ],
+   "write": [
+    "D-S",
+    "N-X"
+   ],
+   "emit": [
+    "VDD-S",
+    "A-X"
+   ]
+  }
+ ]
+}

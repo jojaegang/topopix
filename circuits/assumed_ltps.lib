@@ -1,0 +1,35 @@
+* p-channel LTPS TFT and OLED for comparing topologies.
+* Off leakage: fitted to published data (circuits/ltps_leakage_moon2026.json). On current, swing,
+* overlaps and OLED are ASSUMED. Not a foundry model. scripts/compare_spice_7t1c.py overrides .param values.
+*
+* Channel: I = kp/2 * W/L * (q(Vsg-vt)^2 - q(Vdg-vt)^2), symmetric in source and drain.
+* q(v) -> v above threshold and gives a swing of ss V/decade below it.
+* Off leakage of a 3/3 um TFT: (ic*tanh(V/0.1) + ilk*sinh(V/vlk)) * exp(kg*(Voff-5)), where Voff is
+* the gate voltage above the higher of source and drain. It scales with W.
+* roff and vsat give an extra resistive or constant leakage; they are off by default.
+.param vt=2.0 kp=2.3e-6 ss=0.25 lam=0.01 roff=1e18 vsat=1e6 ic=0 ilk=0 vlk=2.5 kg=0
+.param wsw=3 lsw=3 wtd=3 ltd=16
+.param cst=50f coled=200f cov=1.2f ctd=15f
+.param aq={2*ss/2.302585}
+.func leak(v,off) {(ic*tanh(v/0.1)+ilk*sinh(max(min(v/vlk,14),-14)))*exp(kg*(max(off,0)-5))}
+.func q(v) {v > 30*aq ? v : aq*ln(1+exp(max(v,-200*aq)/aq))}
+
+* switch: d g s, with a constant overlap capacitance on each side
+.subckt psw d g s
+B1 s d I = {kp/2*wsw/lsw}*(q(v(s,g)-{vt})^2-q(v(d,g)-{vt})^2)*(1+{lam}*abs(v(s,d)))
+B2 s d I = v(s,d)/{roff*lsw/wsw}/(1+abs(v(s,d))/{vsat}) + {wsw/3}*leak(v(s,d),v(g)-max(v(s),v(d)))
+C1 g s {cov}
+C2 g d {cov}
+.ends
+
+* drive TFT: d g s. dvt is the threshold error to be compensated.
+* ctd is the channel capacitance, lumped at the source (constant).
+.subckt ptd d g s dvt=0
+B1 s d I = {kp/2*wtd/ltd}*(q(v(s,g)-{vt+dvt})^2-q(v(d,g)-{vt+dvt})^2)*(1+{lam}*abs(v(s,d)))
+B2 s d I = v(s,d)/{roff*ltd/wtd}/(1+abs(v(s,d))/{vsat})
+C1 g s {cov+ctd}
+C2 g d {cov}
+.ends
+
+* OLED: about 3 V at 100 nA
+.model oled D(IS=1e-17 N=5.04)
