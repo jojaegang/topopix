@@ -1,6 +1,7 @@
 # TopoPix: exhaustive topology enumeration of AMOLED pixel circuits
 
-Code and data for the paper "TopoPix: Exhaustive Topology Enumeration of One-Capacitor AMOLED Pixel Circuits With a Diode-Connected Driving TFT" by Jaegang Jo.
+Code and data for the paper "TopoPix: Exhaustive Topology Enumeration of One-Capacitor AMOLED Pixel Circuits With a Diode-Connected Driving TFT" by Jaegang Jo,
+[arXiv:2612.50726](https://arxiv.org/abs/2612.50726).
 
 TopoPix lists every voltage-programmed pixel circuit with up to six switching transistors and one capacitor in which the
 threshold voltage is compensated by diode-connecting the driving transistor. It also compares the resulting circuits in ngspice and generates
@@ -92,6 +93,20 @@ https://doi.org/10.3390/electronics15102226 (CC BY 4.0). The on-state transistor
 assumed. The device model is not a foundry model, and no circuit was fabricated.
 
 Claude (Anthropic) was used to develop the code, and Codex (OpenAI) and Gemini (Google) were used to review it.
+
+## Citation
+
+```bibtex
+@misc{jo2026topopix,
+  title         = {{TopoPix}: Exhaustive Topology Enumeration of One-Capacitor {AMOLED} Pixel Circuits With a Diode-Connected Driving {TFT}},
+  author        = {Jaegang Jo},
+  year          = {2026},
+  eprint        = {2612.50726},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.app-ph},
+  url           = {https://arxiv.org/abs/2612.50726}
+}
+```
 
 ## License
 
